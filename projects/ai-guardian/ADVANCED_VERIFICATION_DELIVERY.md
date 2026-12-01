@@ -26,4 +26,4 @@ Integrate the supplied Python verification concept into the existing AI Guardian
 - No live provider calls unless the owner explicitly authorizes usage and the corresponding server-side key is configured.
 
 ## Current state
-The Python foundation and Android page/client are committed to AI Guardian main. Python CI is being brought online and failures are being corrected. The Python service has not yet been deployed, and the Android-to-Python live request cannot be considered end-to-end verified until a host URL is configured.
+The Python foundation and Android page/client are committed to AI Guardian main. Python CI is being brought online and failures are being corrected. The Python service has not yet been deployed. Vercel Hobby was selected as the intended free runtime, but project creation was denied by the connected Vercel account (HTTP 403); deployment and Android-to-Python end-to-end verification remain blocked until project-creation permission or an approved alternative host is available.
