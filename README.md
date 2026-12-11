@@ -19,17 +19,30 @@ Deliver reliable, secure, accessible, maintainable software while preserving exi
 | [QA Engineer](agents/qa-engineer.md) | Acceptance criteria, regression tests and release evidence |
 | [Release Engineer](agents/release-engineer.md) | CI/CD, builds, signing, deployment and rollback |
 
-## Shared standards
+## Shared standards and skills
 
 - [Engineering workflow](WORKFLOW.md)
 - [Engineering standards](ENGINEERING_STANDARDS.md)
 - [Security policy](SECURITY.md)
 - [Attribution](ATTRIBUTION.md)
+- [Skills catalog](SKILLS_CATALOG.md)
+
+## Specialist skills
+
+| Skill | Use |
+|---|---|
+| [UI UX Pro Max](skills/ui-ux-pro-max/SKILL.md) | Design intelligence, visual systems and UX audits |
+| [shadcn/ui](skills/shadcn-ui/SKILL.md) | Accessible reusable React components |
+| [Motion](skills/motion/SKILL.md) | Animation and interaction engineering |
+| [Magic UI](skills/magic-ui/SKILL.md) | Expressive animated marketing components |
+| [Playwright](skills/playwright/SKILL.md) | Browser automation and end-to-end testing |
+
+These guides reference the official upstream projects and provide K-M-specific activation and safety rules. They do not vendor the full upstream repositories or automatically install dependencies.
 
 ## How to use this repository
 
 1. Identify the target project and requested outcome.
-2. Read the relevant specialist instructions and shared workflow.
+2. Read the relevant specialist agent, skill guide, and shared workflow.
 3. Inspect the target repository before recommending or changing code.
 4. Make the smallest safe change and preserve existing behavior.
 5. Run relevant tests and report actual results.
