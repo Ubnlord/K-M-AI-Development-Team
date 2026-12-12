@@ -18,9 +18,6 @@ Deliver reliable, secure, accessible, maintainable software while preserving exi
 | [Security Auditor](agents/security-auditor.md) | Authentication, authorization, data protection and security reviews |
 | [QA Engineer](agents/qa-engineer.md) | Acceptance criteria, regression tests and release evidence |
 | [Release Engineer](agents/release-engineer.md) | CI/CD, builds, signing, deployment and rollback |
-| [AI Orchestrator](agents/ai-orchestrator.md) | Bounded specialist coordination, scope and evidence |
-| [Dependency Doctor](agents/dependency-doctor.md) | Dependency health, compatibility and cost review |
-| [Evidence Auditor](agents/evidence-auditor.md) | Independent verification of claims, tests and changes |
 
 ## Shared standards and skills
 
@@ -39,16 +36,8 @@ Deliver reliable, secure, accessible, maintainable software while preserving exi
 | [Motion](skills/motion/SKILL.md) | Animation and interaction engineering |
 | [Magic UI](skills/magic-ui/SKILL.md) | Expressive animated marketing components |
 | [Playwright](skills/playwright/SKILL.md) | Browser automation and end-to-end testing |
-| [Scope Creep Detector](skills/scope-creep-detector/SKILL.md) | Compare diffs with approved scope |
-| [Dependency Doctor](skills/dependency-doctor/SKILL.md) | Read-only dependency audit and upgrade planning |
-| [Commit Archaeologist](skills/commit-archaeologist/SKILL.md) | Recover code history and intent |
-| [Notary](skills/notary/SKILL.md) | Evidence-backed completion reporting |
-| [Multi-Agent Orchestration](skills/multi-agent-orchestration/SKILL.md) | Coordinate bounded specialist work |
-| [Self-Improving Skills](skills/self-improving-skills/SKILL.md) | Evaluation-gated instruction improvement |
-| [Corrective RAG](skills/corrective-rag/SKILL.md) | Ground project answers in reliable retrieved evidence |
-| [Trust-Gated Workflow](skills/trust-gated-workflow/SKILL.md) | Match actions to explicit authorization |
 
-These guides reference upstream ideas and provide K-M-specific activation and safety rules. They do not vendor upstream applications or automatically install dependencies.
+These guides reference the official upstream projects and provide K-M-specific activation and safety rules. They do not vendor the full upstream repositories or automatically install dependencies.
 
 ## How to use this repository
 
@@ -59,7 +48,7 @@ These guides reference upstream ideas and provide K-M-specific activation and sa
 5. Run relevant tests and report actual results.
 6. Obtain explicit approval before production releases, destructive actions, or cost-incurring changes.
 
-These files are instruction documents, not autonomous agents or a running multi-agent service by themselves. They can guide ChatGPT, coding assistants, and human contributors when supplied as project context. Actual parallel agents, retrieval infrastructure, browser tools, and automated enforcement require compatible runtime integrations and permissions.
+These files are instruction documents, not autonomous agents or a running multi-agent service by themselves. They can guide ChatGPT, coding assistants, and human contributors when supplied as project context.
 
 ## Project coverage
 
@@ -67,7 +56,7 @@ The team is intended to support K-M projects including AI Guardian, PetPal AI, A
 
 ## Upstream inspiration
 
-The specialist-role approach was informed by [Agency Agents](https://github.com/msitarzewski/agency-agents). Additional agent-skill and application patterns were reviewed from [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps). K-M's role instructions and workflow guides are customized for K-M projects; see [ATTRIBUTION.md](ATTRIBUTION.md).
+The specialist-role approach was informed by [Agency Agents](https://github.com/msitarzewski/agency-agents). K-M's role instructions and engineering standards are customized for K-M projects. See [ATTRIBUTION.md](ATTRIBUTION.md).
 
 ## License
 
